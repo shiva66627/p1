@@ -1,0 +1,5 @@
+==== RANKED SENTENCES SUMMARY (EXTRACTIVE) ====
+The Consultant shall ensure that all services are performed in compliance with applicable financial regulations and professional standards. This Service Agreement is entered into on March 15, 2024, between ABC Consulting Private Limited and FinTech Solutions Limited. The Consultant will submit monthly progress reports and quarterly financial compliance summaries to the Client. In case of breach of confidentiality or non-payment of fees, the Consultant reserves the right to suspend services immediately. ABC Consulting agrees to provide financial advisory and compliance auditing services for a period of twelve months.
+
+==== AI MODEL SUMMARY (ABSTRACTIVE) ====
+This Service Agreement is entered into on March 15, 2024, between ABC Consulting Private Limited and FinTech Solutions Limited. ABC Consulting agrees to provide financial advisory and compliance auditing services for a period of twelve months. The Client agrees to compensate the Consultant with a monthly fee of $10,000, payable at the end of each calendar month.
